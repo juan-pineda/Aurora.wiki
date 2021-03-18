@@ -5,10 +5,10 @@ Aurora generates a realistic data cube from a hydrodynamic simulation of galaxie
 
 The operation of Aurora can be divided into four steps: first, the input file is generated with the observation parameters, the instrument representative set, and some computational parameters. In the second step, the code performs the preprocessing of the simulation according to the orientation of the galaxy in the sky. In the third step, Aurora models the emission of the gas particles taking into account the ionization and recombination processes according to the emission line to be emulated. In the fourth step, the code generates the realistic datacube with the projection of the particle spectrum in the field of view of the instrument, and takes into account the spectral and spatial resolution of the instrument. 
 
-The operation of Aurora can be divided into four steps: first, the input file is generated with the observation parameters, the instrument representative set, and some computational parameters. In the second step, the code performs the preprocessing of the simulation according to the orientation of the galaxy in the sky. In the third step, Aurora models the emission of the gas particles taking into account the ionization and recombination processes according to the emission line to be emulated. In the fourth step, the code generates the realistic data cube with the projection of the particle spectrum in the field of view of the instrument, and takes into account the spectral and spatial resolution of the instrument. 
+This Wiki stores detailed documentation of the code, some examples for generating and post-processing realistic data cubes, and how to add or modify functions to aurora according to the user's needs. 
 
 ## Table of contents
-* Physical support
+* [Physical support](https://github.com/juan-pineda/Aurora/wiki/second-page)
 * Getting started
 * Modules:
    * configuration
