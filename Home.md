@@ -8,8 +8,8 @@ The operation of Aurora can be divided into four steps: first, the input file is
 This Wiki stores detailed documentation of the code, some examples for generating and post-processing realistic data cubes, and how to add or modify functions to aurora according to the user's needs. 
 
 ## Table of contents
+* [Installation](https://github.com/juan-pineda/Aurora/wiki/second-page)
 * [Physical support](https://github.com/juan-pineda/Aurora/wiki/second-page)
-* Getting started
 * Modules:
    * configuration
    * snapshot_tools
