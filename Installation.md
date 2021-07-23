@@ -1,7 +1,5 @@
 Download the code by cloning the git repository using
 
-Download the code by cloning the git repository using
-
 ```
 $ git clone https://github.com/juan-pineda/Aurora.git
 ```
